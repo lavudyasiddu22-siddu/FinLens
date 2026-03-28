@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FinLens AI: Next-Gen Corporate Credit Appraisal
 
-## Getting Started
+**Bridging the Intelligence Gap in Corporate Lending**
 
-First, run the development server:
+## 1️⃣ Context of the Project (Background)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+The corporate lending process in banks is complex and time-consuming. When a company applies for a loan, credit managers must analyze a large amount of financial and non-financial information to evaluate the company’s creditworthiness.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+This information comes from multiple sources and formats, including structured financial data, unstructured documents, external intelligence, and manual observations.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+For example, credit officers must examine:
+- GST filings and tax returns
+- Bank statements and financial statements
+- Annual reports and board meeting minutes
+- Rating agency reports and shareholding structures
+- Industry news and regulatory updates
+- Legal disputes from court records
+- Observations from factory visits and management interviews
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Because this data is scattered across different platforms and formats, the credit evaluation process becomes slow and inefficient. In many banks, preparing a Credit Appraisal Memo (CAM) for a mid-sized corporate loan can take several weeks. During this time, credit managers manually read documents, collect external information, analyze financial ratios, and prepare reports.
 
-## Learn More
+This manual process creates several challenges:
+- It requires significant human effort and time
+- Important risk signals hidden in unstructured documents may be overlooked
+- Human bias can influence lending decisions
+- Delays in loan approvals can affect business growth
 
-To learn more about Next.js, take a look at the following resources:
+With the rapid growth of financial data and advancements in artificial intelligence, there is an opportunity to automate and enhance corporate credit analysis using intelligent systems. 
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**This is where FinLens AI comes in.** FinLens AI aims to act as an AI-powered financial intelligence platform that assists banks in analyzing corporate credit applications more efficiently and accurately.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 2️⃣ Problem Statement
 
-## Deploy on Vercel
+Banks currently rely on manual and fragmented processes to evaluate corporate loan applications. Credit managers must gather information from multiple sources, analyze large volumes of documents, and identify potential risks before recommending whether a loan should be approved.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+However, this approach presents several key problems:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Data Fragmentation:** Corporate financial information is distributed across many systems such as GST filings, financial statements, legal databases, and news sources. Integrating and analyzing this data is difficult.
+- **Unstructured Document Analysis:** Important insights are often hidden in long PDF documents such as annual reports, legal notices, and rating reports. Manually extracting these insights is time-consuming.
+- **Delayed Credit Decisions:** Preparing a complete Credit Appraisal Memo can take days or weeks, slowing down loan approval processes.
+- **Hidden Risk Signals:** Early warning signs such as litigation, negative news, or sector downturns may be missed during manual analysis.
+- **Limited Use of External Intelligence:** Many credit evaluations focus mainly on financial documents and fail to incorporate external intelligence like regulatory changes or market trends.
+
+Because of these challenges, banks need an intelligent system that can automatically collect, analyze, and synthesize multi-source data to support faster and more accurate lending decisions.
+
+## 3️⃣ Proposed Solution
+
+To address these challenges, this project proposes **FinLens AI**, an intelligent corporate credit analysis platform.
+
+FinLens AI uses artificial intelligence and data analysis techniques to:
+- **Ingest structured and unstructured financial data** (handling PDFs, Excel, CSVs gracefully).
+- **Perform automated web research** for company and industry insights (scanning MCA portals, e-Courts, and news).
+- **Integrate qualitative observations** from credit officers dynamically into the risk model.
+- **Evaluate risk** using transparent, explainable scoring models (visualizing the Five Cs of Credit).
+- **Automatically generate** a structured Credit Appraisal Memo (CAM) with clear logic.
+
+By automating key parts of the credit evaluation process, FinLens AI helps banks reduce analysis time, improve decision accuracy, and detect hidden risks earlier.
